@@ -28,6 +28,12 @@ public final class App {
         output.setMargin(new Insets(12,15,12,15));
         output.setLineWrap(true);
         output.setWrapStyleWord(true);
+        if (modules.isEmpty()) {
+            status.setText("Shared project setup");
+            output.setText("No feature modules installed. Add the assigned module files and restart.");
+        } else if (modules.stream().noneMatch(m -> m.getClass().getSimpleName().equals("Accounts"))) {
+            status.setText("Sign-in requires the Accounts module.");
+        }
         month.addActionListener(e -> execute(null,0,new String[0]));
     }
 
@@ -56,9 +62,12 @@ public final class App {
                 var values = fields.stream().map(f -> f instanceof JPasswordField p
                         ? new String(p.getPassword()) : f.getText()).toArray(String[]::new);
                 for (var f: fields) if (f instanceof JPasswordField) f.setText("");
-                if (labels[0].startsWith("14") && JOptionPane.showConfirmDialog(container,
-                        "Delete transaction " + values[0] + "?", "Confirm deletion",
-                        JOptionPane.YES_NO_OPTION)!=JOptionPane.YES_OPTION) return;
+                if (labels[0].startsWith("14")) {
+                    boolean confirmed = JOptionPane.showConfirmDialog(container,
+                            "Delete transaction " + values[0] + "?", "Confirm deletion",
+                            JOptionPane.YES_NO_OPTION)==JOptionPane.YES_OPTION;
+                    values = new String[]{values[0],Boolean.toString(confirmed)};
+                }
                 execute(module,index,values);
             });
             form.add(new JLabel("")); form.add(submit);
