@@ -90,7 +90,9 @@ public final class App {
             Db.require(db.month.getYear()>0 && db.month.getYear()<=9999,"Invalid year");
             String result = module==null ? "" : module.run(index,values);
             StringBuilder view = new StringBuilder(result);
-            if (db.user!=0) for (var m: modules) view.append("\n").append(m.summary());
+            if (db.user!=0 && (module==null || !module.forms()[index][0].matches("(16|17|20).*"))) {
+                for (var m: modules) view.append("\n").append(m.summary());
+            }
             output.setText(view.toString().strip());
             output.setCaretPosition(0);
             status.setText(db.user==0 ? "Sign in to continue" : "Account #"+db.user+"   |   "+db.month);
@@ -124,3 +126,4 @@ public final class App {
         });
     }
 }
+
