@@ -1,0 +1,29 @@
+R01-1	Short name	Al / a@b.co / Abcdef1!	Invalid name
+R01-2	Minimum name	Ali / a@b.co / Abcdef1!	Registered
+R01-3	Maximum name	50 chars / a@b.co / Abcdef1!	Registered
+R01-4	Long name	51 chars / a@b.co / Abcdef1!	Invalid name
+R01-5	Malformed email	Ali / bad / Abcdef1!	Invalid email
+R01-6	Duplicate email	Ali / DEMO@example.org / Abcdef1!	Email already registered
+R01-7	7 chars	Ali / a@b.co / Abcde1!	Invalid password
+R01-8	8 chars	Ali / a@b.co / Abcdef1!	Registered
+R01-9	20 chars	Ali / a@b.co / Abcdefghijklmnopqr1!	Registered
+R01-10	21 chars	Ali / a@b.co / Abcdefghijklmnopqrs1!	Invalid password
+R01-11	No uppercase	Ali / a@b.co / abcdef1!	Invalid password
+R01-12	No digit	Ali / a@b.co / Abcdefg!	Invalid password
+R01-13	No symbol	Ali / a@b.co / Abcdefg1	Invalid password
+R02-1	Valid credentials	a@b.co / Abcdef1!	Signed in
+R02-2	Unknown user	no@b.co / wrong	Invalid credentials
+R02-3	Attempt 4	a@b.co / wrong	Invalid credentials
+R02-4	Attempt 5	a@b.co / wrong	Five or more failed attempts
+R02-5	Attempt 6	a@b.co / wrong	Five or more failed attempts
+R03-1	Wrong current	bad / Example1!	Wrong current password
+R03-2	Reused	Abcdef1! / Abcdef1!	Password unchanged
+R03-3	7 chars	Abcdef1! / Abcde1!	Invalid password
+R03-4	8 chars	Abcdef1! / Newabc1!	Password changed
+R03-5	20 chars	Abcdef1! / Abcdefghijklmnopqr1!	Password changed
+R03-6	21 chars	Abcdef1! / Abcdefghijklmnopqrs1!	Invalid password
+R03-7	Missing classes	Abcdef1! / Password	Invalid password
+R04-1	Below minimum	0.00	Amount out of range
+R04-2	At minimum	0.01	Base 0.01
+R04-3	At maximum	100000.00	Base 100000.00
+R04-4	Above maximum	100000.01	Amount out of range
