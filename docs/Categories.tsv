@@ -1,0 +1,27 @@
+R05-1	2 chars	ab	Invalid name
+R05-2	3 chars	Car	Added
+R05-3	20 chars	20 chars	Added
+R05-4	21 chars	21 chars	Invalid name
+R05-5	Duplicate	books	Duplicate category
+R06-1	2 chars	Food / ab	Invalid name
+R06-2	3 chars	Food / Car	Renamed
+R06-3	20 chars	Food / 20 chars	Renamed
+R06-4	21 chars	Food / 21 chars	Invalid name
+R06-5	Duplicate	Food / books	Duplicate category
+R07-1	Zero entries	Books	Deleted
+R07-2	One entry	Food	Deleted
+R07-3	Missing	Rent	Unknown category
+R07-4	Occupied Other	Other	Other is in use
+R08-1	Below minimum	Food / 0.99	Amount out of range
+R08-2	At minimum	Food / 1.00	Budget 1.00
+R08-3	At maximum	Food / 50000.00	Budget 50000.00
+R08-4	Above maximum	Food / 50000.01	Amount out of range
+R09-1	79.99 spent	Food	No warning
+R09-2	80 spent	Food	Warning 80.00%
+R09-3	99.99 spent	Food	Warning 99.99%
+R09-4	100 spent	Food	No warning
+R09-5	No limit	Books	No budget
+R10-1	99.99 spent	Food	No overrun
+R10-2	100 spent	Food	Over by 0.00
+R10-3	100.01 spent	Food	Over by 0.01
+R10-4	No limit	Books	No budget
