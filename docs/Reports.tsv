@@ -1,0 +1,33 @@
+R16-1	Before start	2026-04-10 / 2026-04-09	Reversed dates
+R16-2	Equal dates	2026-04-10 / 2026-04-10	#1 2026-04-10 Expense 80.00
+R16-3	Next day	2026-04-10 / 2026-04-11	#1 2026-04-10 Expense 80.00; #2 2026-04-11 Income 20.00
+R16-4	No matches	2026-04-12 / 2026-04-12	No matches
+R16-5	Invalid	bad / 2026-04-10	Invalid date
+R17-1	Negative min	-0.01 / 20	Amount out of range
+R17-2	Zero min	0 / 20	#2 2026-04-11 Income 20.00
+R17-3	Negative max	0 / -0.01	Amount out of range
+R17-4	Both zero	0 / 0	No matches
+R17-5	Below min	20 / 19.99	Reversed amounts
+R17-6	Equal amounts	20 / 20	#2 2026-04-11 Income 20.00
+R17-7	Above min	20 / 20.01	#2 2026-04-11 Income 20.00
+R17-8	Both included	20 / 80	#1 2026-04-10 Expense 80.00; #2 2026-04-11 Income 20.00
+R18-1	Below minimum	Trip / 0.99 / 2099-01-01	Amount out of range
+R18-2	At minimum	Trip / 1.00 / 2099-01-01	Goal created
+R18-3	At maximum	Trip / 100000.00 / 2099-01-01	Goal created
+R18-4	Above maximum	Trip / 100000.01 / 2099-01-01	Amount out of range
+R18-5	Empty name	 / 10 / 2099-01-01	Name required
+R18-6	Today	Trip / 10 / #LocalDate.now().toString()	Future date required
+R18-7	Tomorrow	Trip / 10 / #LocalDate.now().plusDays(1).toString()	Goal created
+R19-1	Zero	1 / 0	Amount out of range
+R19-2	Minimum	1 / 0.01	Progress 40.01%
+R19-3	Close goal	1 / 60	Progress 100.00%
+R19-4	Excess	1 / 60.01	Above remaining
+R19-5	Missing	2 / 1	Unknown goal
+R19-6	Bad ID	x / 1	Invalid ID
+R20-1	Month zero	2026 / 0	Invalid period
+R20-2	First month	2026 / 1	2026-01  Income 0.00  Expenses 0.00  Net savings 0.00; Food 0.00%; Books 0.00%
+R20-3	Last month	2026 / 12	2026-12  Income 0.00  Expenses 0.00  Net savings 0.00; Food 0.00%; Books 0.00%
+R20-4	Month 13	2026 / 13	Invalid period
+R20-5	Active month	2026 / 4	2026-04  Income 520.00  Expenses 80.00  Net savings 440.00; Food 100.00%; Books 0.00%
+R20-6	Invalid year	0 / 1	Invalid period
+R20-7	Text month	2026 / abc	Invalid period
