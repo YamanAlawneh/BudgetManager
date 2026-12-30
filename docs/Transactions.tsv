@@ -1,0 +1,35 @@
+R11-1	Below minimum	0.00 / Food / 2026-04-15 / 	Amount out of range
+R11-2	At minimum	0.01 / Food / 2026-04-15 / 	Expense 0.01
+R11-3	At maximum	100000.00 / Food / 2026-04-15 / 	Expense 100000.00
+R11-4	Above maximum	100000.01 / Food / 2026-04-15 / 	Amount out of range
+R11-5	Unknown category	5 / Fuel / 2026-04-15 / 	Unknown category
+R11-6	Invalid day	5 / Food / 2026-02-29 / 	Invalid date
+R11-7	100 chars	5 / Food / 2026-04-15 / 100 chars	Expense 5.00
+R11-8	101 chars	5 / Food / 2026-04-15 / 101 chars	Note too long
+R12-1	Below minimum	0.00 / Job / 2026-04-15	Amount out of range
+R12-2	At minimum	0.01 / Job / 2026-04-15	Income 0.01
+R12-3	At maximum	100000.00 / Job / 2026-04-15	Income 100000.00
+R12-4	Above maximum	100000.01 / Job / 2026-04-15	Amount out of range
+R12-5	2 chars	5 / 2 chars / 2026-04-15	Invalid source
+R12-6	3 chars	5 / 3 chars / 2026-04-15	Income 5.00
+R12-7	30 chars	5 / 30 chars / 2026-04-15	Income 5.00
+R12-8	31 chars	5 / 31 chars / 2026-04-15	Invalid source
+R12-9	Invalid date	5 / Job / 2026-04-31	Invalid date
+R13-1	Below minimum	1 / 0.00 /  / 	Amount out of range
+R13-2	At minimum	1 / 0.01 /  / 	Updated
+R13-3	At maximum	1 / 100000.00 /  / 	Updated
+R13-4	Above maximum	1 / 100000.01 /  / 	Amount out of range
+R13-5	Move category	1 /  / 2026-05-01 / Books	Updated
+R13-6	Missing ID	3 / 5 /  / 	Unknown transaction
+R13-7	Income category	2 /  /  / Food	Income has no category
+R13-8	Bad date	1 /  / bad / 	Invalid date
+R14-1	Before first ID	0 / true	Unknown transaction
+R14-2	First ID	1 / true	Deleted
+R14-3	Last ID	2 / true	Deleted
+R14-4	After last ID	3 / true	Unknown transaction
+R14-5	Cancelled	1 / false	Cancelled
+R14-6	Bad ID	x / true	Invalid ID
+R15-1	Below zero		Balance -0.01
+R15-2	Break-even		Balance 0.00
+R15-3	Above zero		Balance 0.01
+R15-4	Normal		Balance 440.00
